@@ -13,8 +13,16 @@
       "type": "string",
       "description": "When this skill should be used",
       "minLength": 1
+    },
+    "license": {
+      "type": "string",
+      "description": "Optional SPDX license id, as used by some third-party skill sets"
+    },
+    "metadata": {
+      "type": "object",
+      "description": "Optional free-form metadata (e.g. author, tags), as used by some third-party skill sets"
     }
   },
   "required": ["name", "description"],
-  "additionalProperties": false
+  "additionalProperties": true
 }
