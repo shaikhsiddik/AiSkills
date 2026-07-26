@@ -45,9 +45,27 @@ Copied unmodified from [chrisbanes/skills](https://github.com/chrisbanes/skills)
 [`skills/android/NOTICE.md`](skills/android/NOTICE.md) and
 [`skills/android/LICENSE`](skills/android/LICENSE).
 
+## iOS / Swift / SwiftUI skills (`skills/ios/`)
+
+86 skills spanning SwiftUI, core Swift, and Apple frameworks (AVKit, HealthKit,
+CloudKit, CoreML, WidgetKit, and more) — see
+[`skills/ios/NOTICE.md`](skills/ios/NOTICE.md) for the full list, or browse
+the folder directly.
+
+Copied from [dpearson2699/swift-ios-skills](https://github.com/dpearson2699/swift-ios-skills),
+licensed under **PolyForm Perimeter 1.0.0** — not permissive open source. That
+license forbids distributing a competing product, including via plug-ins,
+and this repo redistributes `skills/ios/` as part of its own plugin
+marketplace, which is a real gray area under that clause. Kept in per
+explicit decision when this was raised — see
+[`skills/ios/NOTICE.md`](skills/ios/NOTICE.md) and
+[`skills/ios/LICENSE`](skills/ios/LICENSE) before redistributing this repo
+further.
+
 Each skill is a single `SKILL.md` (name + description frontmatter, then
 instructions) — the same file works unmodified across tools; only the
-install path differs.
+install path differs. The iOS skills additionally carry their own
+`references/`/`evals/` subfolders, copied as-is.
 
 ## Install (local dev machine)
 

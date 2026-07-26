@@ -1,14 +1,14 @@
 {
   "name": "aiskills",
   "version": "0.1.0",
-  "description": "Tool-agnostic dev skills: plan/review/qa/design/investigate/ship/document workflow, testing-framework guides, and Android/Kotlin/Compose skills.",
+  "description": "Tool-agnostic dev skills: plan/review/qa/design/investigate/ship/document workflow, testing-framework guides, Android/Kotlin/Compose skills, and iOS/Swift/SwiftUI skills.",
   "license": "MIT",
-  "keywords": ["dev-workflow", "testing", "android", "kotlin", "compose", "skills"],
+  "keywords": ["dev-workflow", "testing", "android", "kotlin", "compose", "ios", "swift", "swiftui", "skills"],
   "skills": "./skills/",
   "interface": {
     "displayName": "AiSkills",
-    "shortDescription": "Dev workflow, testing, and Android/Kotlin/Compose skills.",
-    "longDescription": "Plan/review/qa/design/investigate/ship/document workflow skills, per-framework testing skills, and Android/Kotlin/Compose skills.",
+    "shortDescription": "Dev workflow, testing, Android/Kotlin/Compose, and iOS/Swift/SwiftUI skills.",
+    "longDescription": "Plan/review/qa/design/investigate/ship/document workflow skills, per-framework testing skills, Android/Kotlin/Compose skills, and iOS/Swift/SwiftUI skills.",
     "category": "Developer Tools",
     "capabilities": ["Skills"]
   }
