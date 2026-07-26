@@ -1,0 +1,6 @@
+{
+  "name": "aiskills",
+  "plugins": [
+    { "name": "aiskills", "source": "./" }
+  ]
+}
