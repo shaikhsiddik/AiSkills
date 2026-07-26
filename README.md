@@ -1,9 +1,9 @@
 # AiSkills
 
-A tool-agnostic skill set: 140 skills across the core dev loop (plan → build
+A tool-agnostic skill set: 209 skills across the core dev loop (plan → build
 → review → qa → ship), per-framework testing guidance, Android/Kotlin/Compose,
-iOS/Swift/SwiftUI, and React Native — installable in Claude Code, Codex CLI,
-Cursor, OpenCode, and others.
+iOS/Swift/SwiftUI, React Native, and DevOps/pipelines — installable in Claude
+Code, Codex CLI, Cursor, OpenCode, and others.
 
 | Category | Count | Source |
 |---|---|---|
@@ -12,6 +12,7 @@ Cursor, OpenCode, and others.
 | Android / Kotlin / Compose (`skills/android/`) | 18 | Third-party (Apache-2.0) |
 | iOS / Swift / SwiftUI (`skills/ios/`) | 86 | Third-party (PolyForm Perimeter 1.0.0) |
 | React Native (`skills/react-native/`) | 9 | Third-party (MIT) |
+| DevOps / pipelines (`skills/devops/`) | 69 | Third-party, two sources (MIT) |
 
 ## Skills
 
@@ -90,6 +91,38 @@ attribution. Each skill folder also carries its own `agents/openai.yaml`,
 also uses optional `license`/`metadata` fields beyond this repo's usual
 `name`/`description` — see [`skills.schema.json`](skills.schema.json).
 
+## DevOps / pipeline skills (`skills/devops/`)
+
+69 skills from two third-party MIT-licensed sources:
+
+**From Anmol Nagpal's devops-skills (12):** `adr` · `appsec` · `ci` ·
+`deploy` · `docker` · `finops` · `k8s` · `owasp` · `tf` · `wrapper-tf` ·
+`devops-github` · `devops-github-actions` (the last two renamed from
+`github`/`github-actions` in the source, to avoid colliding with the
+unrelated, React-Native-specific `github`/`github-actions` skills already in
+`skills/react-native/`).
+
+**From j4flmao's agent-skills, `skills/devops/` (57):** everything in that
+folder except two empty placeholder entries and five direct topic/name
+duplicates of the set above (`docker`, `kubernetes`, `terraform`, `finops`,
+`github-actions`) — cloud providers (`aws`, `azure`, `gcp`, `oracle-cloud`,
+`ibm-cloud`, `alibaba-cloud`, `digitalocean`, `hetzner`, ...), Kubernetes
+specializations (`kubernetes-patterns`, `kubernetes-autoscaling`,
+`kubernetes-operators`, `kubernetes-for-data`), CI tools (`jenkins`,
+`circleci`, `gitlab-ci`), GitOps/platform (`argo-cd`, `gitops`, `helm-patterns`,
+`crossplane`, `pulumi`, `vault`, `policy-as-code`, `service-mesh`,
+`internal-developer-platform`), and more — see
+[`skills/devops/NOTICE.md`](skills/devops/NOTICE.md) for the full list.
+
+See [`skills/devops/NOTICE.md`](skills/devops/NOTICE.md) for exactly what
+was excluded/renamed and why, and [`LICENSE-anmolnagpal`](skills/devops/LICENSE-anmolnagpal)
+/ [`LICENSE-j4flmao`](skills/devops/LICENSE-j4flmao) for the two license
+texts. A few source skills had frontmatter `name:` values that didn't match
+their directory (inconsistent even within the source repos) — normalized to
+match, per [`skills.schema.json`](skills.schema.json). Anmol Nagpal's
+`specs/` reference folder (no `SKILL.md`, cost/security reference docs) is
+also carried along, not installed as a skill itself.
+
 ## Install (local dev machine)
 
 ```bash
@@ -147,7 +180,7 @@ Add `skills/<name>/SKILL.md` (or nest it under a category folder like
 
 ## License
 
-MIT for this repo's own content — see [`LICENSE`](LICENSE). Three folders
+MIT for this repo's own content — see [`LICENSE`](LICENSE). Four folders
 carry their own third-party license instead, unchanged from their source:
 
 | Folder | License | Details |
@@ -155,3 +188,4 @@ carry their own third-party license instead, unchanged from their source:
 | `skills/android/` | Apache-2.0 | [`LICENSE`](skills/android/LICENSE) / [`NOTICE.md`](skills/android/NOTICE.md) |
 | `skills/ios/` | PolyForm Perimeter 1.0.0 (not permissive) | [`LICENSE`](skills/ios/LICENSE) / [`NOTICE.md`](skills/ios/NOTICE.md) — read this one before redistributing the repo further |
 | `skills/react-native/` | MIT | [`LICENSE`](skills/react-native/LICENSE) / [`NOTICE.md`](skills/react-native/NOTICE.md) |
+| `skills/devops/` | MIT (two sources) | [`LICENSE-anmolnagpal`](skills/devops/LICENSE-anmolnagpal) + [`LICENSE-j4flmao`](skills/devops/LICENSE-j4flmao) / [`NOTICE.md`](skills/devops/NOTICE.md) |
