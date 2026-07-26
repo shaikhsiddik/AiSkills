@@ -10,6 +10,7 @@ plus investigate (debugging) and document. Kept intentionally small.
 | [`plan`](skills/plan/SKILL.md) | Scope a feature/bug before writing code |
 | [`review`](skills/review/SKILL.md) | Find real bugs in a diff before it ships |
 | [`qa`](skills/qa/SKILL.md) | Manually test a running app/feature |
+| [`design`](skills/design/SKILL.md) | Audit and fix a UI's visual/interaction quality |
 | [`investigate`](skills/investigate/SKILL.md) | Root-cause a bug before fixing it |
 | [`ship`](skills/ship/SKILL.md) | Test, commit, and open the PR |
 | [`document`](skills/document/SKILL.md) | Keep docs in sync with what shipped |
