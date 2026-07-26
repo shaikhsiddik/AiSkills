@@ -1,9 +1,9 @@
 # AiSkills
 
-A tool-agnostic skill set: 131 skills across the core dev loop (plan → build
+A tool-agnostic skill set: 140 skills across the core dev loop (plan → build
 → review → qa → ship), per-framework testing guidance, Android/Kotlin/Compose,
-and iOS/Swift/SwiftUI — installable in Claude Code, Codex CLI, Cursor,
-OpenCode, and others.
+iOS/Swift/SwiftUI, and React Native — installable in Claude Code, Codex CLI,
+Cursor, OpenCode, and others.
 
 | Category | Count | Source |
 |---|---|---|
@@ -11,6 +11,7 @@ OpenCode, and others.
 | Testing (`skills/testing/`) | 20 | Original |
 | Android / Kotlin / Compose (`skills/android/`) | 18 | Third-party (Apache-2.0) |
 | iOS / Swift / SwiftUI (`skills/ios/`) | 86 | Third-party (PolyForm Perimeter 1.0.0) |
+| React Native (`skills/react-native/`) | 9 | Third-party (MIT) |
 
 ## Skills
 
@@ -74,6 +75,21 @@ instructions) — the same file works unmodified across tools; only the
 install path differs. The iOS skills additionally carry their own
 `references/`/`evals/` subfolders, copied as-is.
 
+## React Native skills (`skills/react-native/`)
+
+`assess-react-native-migration` · `create-react-native-library` · `github` ·
+`github-actions` · `react-native-best-practices` ·
+`react-native-brownfield-migration` · `react-native-tv-best-practices` ·
+`react-navigation` · `upgrading-react-native`
+
+Copied unmodified from a third-party skill set, licensed MIT — see
+[`skills/react-native/NOTICE.md`](skills/react-native/NOTICE.md) and
+[`skills/react-native/LICENSE`](skills/react-native/LICENSE) for source and
+attribution. Each skill folder also carries its own `agents/openai.yaml`,
+`POWER.md`, and `references/` where present — copied as-is. Frontmatter here
+also uses optional `license`/`metadata` fields beyond this repo's usual
+`name`/`description` — see [`skills.schema.json`](skills.schema.json).
+
 ## Install (local dev machine)
 
 ```bash
@@ -131,10 +147,11 @@ Add `skills/<name>/SKILL.md` (or nest it under a category folder like
 
 ## License
 
-MIT for this repo's own content — see [`LICENSE`](LICENSE). Two folders carry
-their own third-party license instead, unchanged from their source:
+MIT for this repo's own content — see [`LICENSE`](LICENSE). Three folders
+carry their own third-party license instead, unchanged from their source:
 
 | Folder | License | Details |
 |---|---|---|
 | `skills/android/` | Apache-2.0 | [`LICENSE`](skills/android/LICENSE) / [`NOTICE.md`](skills/android/NOTICE.md) |
 | `skills/ios/` | PolyForm Perimeter 1.0.0 (not permissive) | [`LICENSE`](skills/ios/LICENSE) / [`NOTICE.md`](skills/ios/NOTICE.md) — read this one before redistributing the repo further |
+| `skills/react-native/` | MIT | [`LICENSE`](skills/react-native/LICENSE) / [`NOTICE.md`](skills/react-native/NOTICE.md) |
