@@ -28,3 +28,26 @@ widely or the original author objects.
 If you redistribute this folder further, you must carry forward both the
 Required Notice above and the license terms/URL — that obligation is
 independent of the noncompete question.
+
+## Skills (86)
+
+accessorysetupkit · activitykit · adattributionkit · alarmkit · app-clips ·
+app-intents · app-store-optimization · app-store-review · apple-on-device-ai ·
+appmigrationkit · audioaccessorykit · authentication · avkit ·
+background-processing · browserenginekit · callkit · carplay · cloudkit ·
+contacts-framework · core-bluetooth · core-data · core-motion · core-nfc ·
+coreml · cryptokit · cryptotokenkit · debugging-instruments ·
+device-integrity · dockkit · energykit · eventkit · financekit ·
+focus-engine · gamekit · healthkit · homekit · ios-accessibility ·
+ios-ettrace-performance · ios-localization · ios-memgraph-analysis ·
+ios-networking · ios-simulator · mapkit · metrickit · musickit ·
+natural-language · paperkit · passkit · pdfkit · pencilkit · permissionkit ·
+photokit · push-notifications · realitykit · relevancekit · scenekit ·
+sensorkit · shareplay-activities · speech-recognition · spritekit ·
+storekit · swift-api-design-guidelines · swift-architecture ·
+swift-charts · swift-codable · swift-concurrency · swift-formatstyle ·
+swift-language · swift-security · swift-testing · swiftdata · swiftlint ·
+swiftui-animation · swiftui-gestures · swiftui-layout-components ·
+swiftui-liquid-glass · swiftui-navigation · swiftui-patterns ·
+swiftui-performance · swiftui-uikit-interop · swiftui-webkit · tabletopkit ·
+tipkit · vision-framework · weatherkit · widgetkit

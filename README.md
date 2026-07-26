@@ -1,7 +1,16 @@
 # AiSkills
 
-A small, tool-agnostic skill set for the dev loop: plan → build → review → qa → ship,
-plus investigate (debugging) and document. Kept intentionally small.
+A tool-agnostic skill set: 131 skills across the core dev loop (plan → build
+→ review → qa → ship), per-framework testing guidance, Android/Kotlin/Compose,
+and iOS/Swift/SwiftUI — installable in Claude Code, Codex CLI, Cursor,
+OpenCode, and others.
+
+| Category | Count | Source |
+|---|---|---|
+| Core workflow (`skills/`) | 7 | Original |
+| Testing (`skills/testing/`) | 20 | Original |
+| Android / Kotlin / Compose (`skills/android/`) | 18 | Third-party (Apache-2.0) |
+| iOS / Swift / SwiftUI (`skills/ios/`) | 86 | Third-party (PolyForm Perimeter 1.0.0) |
 
 ## Skills
 
@@ -40,10 +49,9 @@ third-party package.
 `kotlin-flow-state-event-modeling` · `kotlin-functions` ·
 `kotlin-multiplatform-expect-actual` · `kotlin-types-value-class`
 
-Copied unmodified from [chrisbanes/skills](https://github.com/chrisbanes/skills)
-(Chris Banes), licensed Apache-2.0 — see
+Copied unmodified from a third-party skill set, licensed Apache-2.0 — see
 [`skills/android/NOTICE.md`](skills/android/NOTICE.md) and
-[`skills/android/LICENSE`](skills/android/LICENSE).
+[`skills/android/LICENSE`](skills/android/LICENSE) for source and attribution.
 
 ## iOS / Swift / SwiftUI skills (`skills/ios/`)
 
@@ -52,15 +60,14 @@ CloudKit, CoreML, WidgetKit, and more) — see
 [`skills/ios/NOTICE.md`](skills/ios/NOTICE.md) for the full list, or browse
 the folder directly.
 
-Copied from [dpearson2699/swift-ios-skills](https://github.com/dpearson2699/swift-ios-skills),
-licensed under **PolyForm Perimeter 1.0.0** — not permissive open source. That
-license forbids distributing a competing product, including via plug-ins,
-and this repo redistributes `skills/ios/` as part of its own plugin
-marketplace, which is a real gray area under that clause. Kept in per
-explicit decision when this was raised — see
-[`skills/ios/NOTICE.md`](skills/ios/NOTICE.md) and
-[`skills/ios/LICENSE`](skills/ios/LICENSE) before redistributing this repo
-further.
+Copied from a third-party skill set, licensed under **PolyForm Perimeter
+1.0.0** — not permissive open source. That license forbids distributing a
+competing product, including via plug-ins, and this repo redistributes
+`skills/ios/` as part of its own plugin marketplace, which is a real gray
+area under that clause. Kept in per explicit decision when this was raised —
+see [`skills/ios/NOTICE.md`](skills/ios/NOTICE.md) and
+[`skills/ios/LICENSE`](skills/ios/LICENSE) for source, attribution, and the
+full license text before redistributing this repo further.
 
 Each skill is a single `SKILL.md` (name + description frontmatter, then
 instructions) — the same file works unmodified across tools; only the
@@ -84,8 +91,7 @@ everywhere immediately, no re-install needed.
 ## Install (as a plugin, from anywhere)
 
 This repo is also packaged the way [gstack](https://github.com/garrytan/gstack)
-and [chrisbanes/skills](https://github.com/chrisbanes/skills) are, so it can
-be installed without cloning it into a fixed local path. Remote:
+is, so it can be installed without cloning it into a fixed local path. Remote:
 `https://github.com/shaikhsiddik/AiSkills` (push local commits before using
 the remote-based install commands below).
 
@@ -125,6 +131,10 @@ Add `skills/<name>/SKILL.md` (or nest it under a category folder like
 
 ## License
 
-MIT for this repo's own content — see [`LICENSE`](LICENSE). The
-`skills/android/` folder is copied from a third party and stays under its
-original Apache-2.0 license (see that folder's own `LICENSE`/`NOTICE.md`).
+MIT for this repo's own content — see [`LICENSE`](LICENSE). Two folders carry
+their own third-party license instead, unchanged from their source:
+
+| Folder | License | Details |
+|---|---|---|
+| `skills/android/` | Apache-2.0 | [`LICENSE`](skills/android/LICENSE) / [`NOTICE.md`](skills/android/NOTICE.md) |
+| `skills/ios/` | PolyForm Perimeter 1.0.0 (not permissive) | [`LICENSE`](skills/ios/LICENSE) / [`NOTICE.md`](skills/ios/NOTICE.md) — read this one before redistributing the repo further |
