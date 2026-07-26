@@ -24,10 +24,11 @@ for entry in "${TOOL_ROOTS[@]}"; do
   target_root="${entry#*:}"
   [ -d "$HOME/$marker" ] || continue
   mkdir -p "$target_root"
-  for skill_dir in "$SRC"/*/; do
+  while IFS= read -r skill_md; do
+    skill_dir="$(dirname "$skill_md")"
     name="$(basename "$skill_dir")"
     ln -sfn "$skill_dir" "$target_root/$name"
-  done
+  done < <(find "$SRC" -name SKILL.md)
   echo "installed -> $target_root"
   installed_any=true
 done
