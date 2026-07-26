@@ -90,8 +90,8 @@ everywhere immediately, no re-install needed.
 
 ## Install (as a plugin, from anywhere)
 
-This repo is also packaged the way [gstack](https://github.com/garrytan/gstack)
-is, so it can be installed without cloning it into a fixed local path. Remote:
+This repo is packaged as an installable plugin, so it can be installed
+without cloning it into a fixed local path. Remote:
 `https://github.com/shaikhsiddik/AiSkills` (push local commits before using
 the remote-based install commands below).
 
