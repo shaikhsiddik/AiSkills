@@ -23,6 +23,10 @@ SOFTWARE.
 ---
 
 This license covers this repository's own skill content. The contents of
-skills/android/ are copied from https://github.com/chrisbanes/skills and
-remain licensed under Apache License 2.0 — see skills/android/LICENSE and
-skills/android/NOTICE.md.
+skills/android/ are copied from a third-party skill set and remain licensed
+under Apache License 2.0 — see skills/android/LICENSE and
+skills/android/NOTICE.md for source and attribution.
+
+The contents of skills/ios/ are copied from a third-party skill set and
+remain licensed under PolyForm Perimeter 1.0.0 — see skills/ios/LICENSE and
+skills/ios/NOTICE.md for source and attribution.

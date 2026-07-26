@@ -1,7 +1,7 @@
 {
   "name": "aiskills",
   "version": "0.1.0",
-  "description": "Tool-agnostic dev skills: plan/review/qa/design/investigate/ship/document workflow, testing-framework guides, Android/Kotlin/Compose skills (from chrisbanes/skills, Apache-2.0), and iOS/Swift/SwiftUI skills (from swift-ios-skills, PolyForm Perimeter 1.0.0).",
+  "description": "Tool-agnostic dev skills: plan/review/qa/design/investigate/ship/document workflow, testing-framework guides, Android/Kotlin/Compose skills, and iOS/Swift/SwiftUI skills.",
   "type": "module",
   "main": ".opencode/plugins/aiskills.js",
   "license": "MIT",
